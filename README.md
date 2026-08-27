@@ -1,19 +1,12 @@
-# Rakhi Forever — Free Interactive Raksha Bandhan Website
+# Private-style Rakhi Surprise
 
-A single-file, mobile-first interactive Rakhi surprise website.
+This version is hard-coded for one recipient:
+- Recipient: Deepu
+- From: Yaswanth
 
-## Run
-Open `index.html` in a browser.
+The public URL contains no name, message, query parameters, or personal data:
+https://YOUR-USERNAME.github.io/Pavan/
 
-## Free hosting
-GitHub Pages can publish static HTML/CSS/JavaScript from a repository. See:
-https://docs.github.com/en/pages/getting-started-with-github-pages
+Important: GitHub Pages is a public website. "Private-style" here means the URL itself does not expose the recipient/message; anyone who gets the URL can still open it.
 
-Vercel also has a free Hobby plan for personal, non-commercial projects:
-https://vercel.com/docs/plans/hobby
-
-## Notes
-- No backend is required.
-- Photos are previewed locally in the visitor's browser.
-- The generated surprise link carries the name/message in the URL; don't put sensitive information in it.
-- This is an original project and is not affiliated with BuildNectic.
+Replace the old index.html in the Pavan repository with this file and commit.
