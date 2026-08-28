@@ -3,140 +3,172 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#4b1028">
-<title>Rakhi Forever — A Bond Beyond Words</title>
-<meta name="description" content="A cinematic interactive Raksha Bandhan surprise.">
+<meta name="theme-color" content="#16050d">
+<title>A Little Rakhi Surprise ❤️</title>
 <style>
-:root{--bg:#170a12;--wine:#4b1028;--rose:#b83a63;--gold:#f5c76b;--cream:#fff4dc;--muted:#d9c4ca;--card:rgba(255,255,255,.08)}
-*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:Georgia,"Times New Roman",serif;background:radial-gradient(circle at 50% 10%,#6d1739 0,#2a0b1a 38%,#10070c 100%);color:var(--cream);overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 20% 30%,rgba(245,199,107,.08),transparent 25%),radial-gradient(circle at 80% 70%,rgba(184,58,99,.1),transparent 25%);z-index:0}
-button,input,textarea{font:inherit}button{cursor:pointer}
-.app{position:relative;z-index:1;max-width:780px;margin:auto;min-height:100vh;padding:20px}
-.top{display:flex;justify-content:space-between;align-items:center;gap:10px;position:sticky;top:0;z-index:20;padding:10px 0}
-.brand{letter-spacing:.12em;text-transform:uppercase;font-size:12px;color:var(--gold)}
-.iconBtn,.musicBtn{border:1px solid rgba(245,199,107,.35);background:rgba(0,0,0,.22);color:var(--cream);border-radius:999px;padding:9px 13px}
-.screen{display:none;min-height:calc(100vh - 80px);align-items:center;justify-content:center;text-align:center;padding:28px 0}.screen.active{display:flex}
-.panel{width:100%;max-width:680px;background:linear-gradient(145deg,rgba(255,255,255,.09),rgba(255,255,255,.035));border:1px solid rgba(245,199,107,.2);box-shadow:0 25px 80px rgba(0,0,0,.35);border-radius:30px;padding:30px 22px;backdrop-filter:blur(10px)}
-.eyebrow{color:var(--gold);letter-spacing:.22em;text-transform:uppercase;font-size:11px}.title{font-size:clamp(40px,10vw,76px);line-height:.95;margin:16px 0 10px;font-weight:500}.sub{color:var(--muted);line-height:1.7;max-width:580px;margin:0 auto 24px}
-.cta{border:0;border-radius:999px;padding:14px 24px;background:linear-gradient(135deg,#f7d37f,#c78b32);color:#2a1207;font-weight:bold;box-shadow:0 10px 30px rgba(245,199,107,.2)}
-.secondary{border:1px solid rgba(245,199,107,.35);border-radius:999px;padding:12px 20px;background:transparent;color:var(--cream);margin-left:8px}
-.lamp{font-size:74px;filter:drop-shadow(0 0 25px rgba(245,199,107,.65));animation:flicker 1.8s infinite alternate}.petals{font-size:28px;letter-spacing:18px;opacity:.8}
-@keyframes flicker{from{transform:scale(1);filter:drop-shadow(0 0 15px rgba(245,199,107,.5))}to{transform:scale(1.06);filter:drop-shadow(0 0 35px rgba(245,199,107,.95))}}
-.choices{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:520px;margin:25px auto}.choice{padding:20px;border-radius:22px;background:rgba(255,255,255,.06);border:1px solid rgba(245,199,107,.2);color:var(--cream)}.choice strong{display:block;color:var(--gold);font-size:20px;margin-bottom:7px}.choice span{font-size:13px;color:var(--muted)}
-.ritual{margin:22px auto;width:min(280px,80vw);height:190px;border-radius:24px;background:linear-gradient(#3b1525,#190a11);border:1px solid rgba(245,199,107,.3);position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}.thali{font-size:80px}.tilak{position:absolute;width:16px;height:42px;border-radius:50%;background:#c42b3c;top:70px;opacity:0;box-shadow:0 0 18px #c42b3c}.tilak.done{opacity:1;animation:tilak .7s}.wrist{font-size:95px;transform:rotate(-8deg)}.rakhi{position:absolute;font-size:42px;opacity:0}.rakhi.tie{opacity:1;animation:wrap 1.2s}.sweet{font-size:80px}.seal{font-size:95px;filter:drop-shadow(0 0 18px rgba(245,199,107,.5))}
-@keyframes tilak{0%{transform:scale(.1)}70%{transform:scale(1.25)}100%{transform:scale(1)}}@keyframes wrap{0%{transform:translateX(-100px) rotate(-40deg);opacity:0}100%{transform:translateX(0) rotate(0);opacity:1}}
-.field{display:grid;gap:12px;max-width:560px;margin:20px auto}.field input,.field textarea{width:100%;padding:14px 16px;border-radius:15px;border:1px solid rgba(245,199,107,.22);background:rgba(0,0,0,.2);color:var(--cream);outline:none}.field textarea{min-height:110px;resize:vertical}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:20px 0}.photo{aspect-ratio:1;border-radius:15px;overflow:hidden;background:rgba(255,255,255,.05);border:1px dashed rgba(245,199,107,.25);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:12px}.photo img{width:100%;height:100%;object-fit:cover}
-.letter{background:#fff3d4;color:#401d18;border-radius:5px;padding:28px;text-align:left;line-height:1.8;box-shadow:0 15px 50px #0008;transform:rotate(-.5deg)}.letter h3{text-align:center;color:#8e2e43}
-.promise{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:20px 0}.promise button{padding:16px;border-radius:16px;border:1px solid rgba(245,199,107,.22);background:rgba(255,255,255,.05);color:var(--cream)}.promise button.selected{background:rgba(184,58,99,.25);border-color:var(--gold)}
-.progress{height:4px;background:#ffffff15;border-radius:9px;margin:0 0 12px;overflow:hidden}.progress i{display:block;height:100%;width:0;background:var(--gold);transition:.4s}
-.hidden{display:none!important}.small{font-size:12px;color:var(--muted)}.sharebox{word-break:break-all;padding:13px;border-radius:13px;background:#0004;color:var(--gold);font-size:12px;margin:14px 0}
-footer{padding:20px 0 35px;text-align:center;color:#a98f98;font-size:11px}
-@media(max-width:560px){.choices,.promise{grid-template-columns:1fr}.secondary{margin:10px 0 0}.gallery{grid-template-columns:repeat(3,1fr)}.panel{padding:25px 16px}}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#10050b;color:#fff4df;font-family:Georgia,"Times New Roman",serif}
+body{overflow-x:hidden;background:radial-gradient(circle at 50% 18%,#761c42 0,#32101f 34%,#10050b 78%);transition:background 1s}
+button{font:inherit;cursor:pointer}.wrap{max-width:760px;margin:auto;padding:18px 18px 42px;position:relative;z-index:2}
+.top{height:38px;display:flex;justify-content:flex-end;align-items:center}.sound{border:1px solid #d9aa584d;background:#ffffff0c;color:#ffe8b0;border-radius:30px;padding:8px 12px;font-size:12px}
+.screen{display:none;min-height:calc(100vh - 65px);align-items:center;justify-content:center;text-align:center}.screen.active{display:flex;animation:appear .9s ease both}
+.card{width:100%;padding:30px 22px;border-radius:34px;background:linear-gradient(145deg,#ffffff12,#ffffff05);border:1px solid #f4c96b42;box-shadow:0 30px 100px #0008;backdrop-filter:blur(12px);overflow:hidden;position:relative}
+.card:before{content:"";position:absolute;inset:-30%;background:radial-gradient(circle,#f3c86710,transparent 45%);animation:glow 5s ease-in-out infinite;pointer-events:none}
+.content{position:relative;z-index:2}.eyebrow{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#f5cb70}.title{font-size:clamp(43px,12vw,78px);line-height:.92;font-weight:500;margin:17px 0}.subtitle{color:#decbd0;line-height:1.75;max-width:590px;margin:0 auto 26px}
+.gold{color:#f5cb70}.cta{border:0;border-radius:999px;padding:15px 27px;background:linear-gradient(135deg,#ffe19a,#bf8430);color:#32140c;font-weight:bold;box-shadow:0 12px 40px #e6ad492d;position:relative;overflow:hidden}.cta:after{content:"";position:absolute;top:0;left:-100%;width:70%;height:100%;background:#fff7;transform:skewX(-20deg);animation:shine 3s infinite}
+.alt{border:1px solid #f4c96b55;border-radius:999px;padding:12px 20px;background:#ffffff09;color:#fff4df;margin-left:8px}
+.flame{font-size:82px;display:inline-block;filter:drop-shadow(0 0 28px #f4bb55);animation:flame 1.5s ease-in-out infinite alternate}
+.petal{position:fixed;top:-50px;font-size:20px;z-index:1;animation:fall linear forwards;pointer-events:none;opacity:.85}
+.ring{width:150px;height:150px;margin:15px auto 25px;border-radius:50%;border:1px solid #f4c96b66;display:grid;place-items:center;box-shadow:inset 0 0 40px #f4c96b10,0 0 50px #f4c96b12;animation:ring 4s linear infinite}.ring span{font-size:72px}
+.ritual{width:min(330px,88vw);height:210px;margin:20px auto;border-radius:25px;border:1px solid #f4c96b45;background:linear-gradient(160deg,#5a1c36,#1b0b14);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:inset 0 0 50px #0008}.ritual .main{font-size:92px;filter:drop-shadow(0 8px 15px #0006)}.tilak{position:absolute;width:19px;height:45px;border-radius:50%;background:#d52c3e;box-shadow:0 0 25px #d52c3e;opacity:0;top:71px}.tilak.on{opacity:1;animation:pop .7s}.rakhi{position:absolute;font-size:50px;opacity:0}.rakhi.on{opacity:1;animation:tie 1.3s}.sweet{animation:bounce 1s infinite alternate}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:18px 0}.slot{aspect-ratio:1;border-radius:16px;background:#ffffff08;border:1px dashed #f4c96b44;display:grid;place-items:center;color:#cdb9bf;font-size:12px;overflow:hidden}.slot img{width:100%;height:100%;object-fit:cover}
+.letter{background:#fff1cf;color:#4a201b;text-align:left;padding:27px 23px;border-radius:5px;box-shadow:0 20px 60px #0008;line-height:1.8;transform:rotate(-.4deg)}.letter h3{text-align:center;color:#8c2b43}
+.promises{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0}.promise{border:1px solid #f4c96b38;background:#ffffff07;color:#fff4df;padding:15px;border-radius:17px}.promise.selected{background:#9e2d511f;border-color:#f4c96b}.seal{font-size:100px;animation:seal 1.5s ease-in-out infinite alternate}
+.final-heart{font-size:105px;animation:heart 1s infinite}
+.small{font-size:12px;color:#bcaab0}.progress{position:fixed;top:0;left:0;width:100%;height:3px;background:#fff1}.progress i{display:block;height:100%;width:0;background:#f5cb70;transition:width .5s}
+.spark{position:fixed;z-index:50;pointer-events:none;animation:spark 1.2s ease-out forwards}
+@keyframes appear{from{opacity:0;transform:translateY(20px) scale(.98)}to{opacity:1;transform:none}}@keyframes glow{50%{transform:scale(1.08);opacity:1}}@keyframes flame{to{transform:scale(1.08) rotate(2deg);filter:drop-shadow(0 0 42px #ffd36f)}}@keyframes shine{0%,55%{left:-100%}80%,100%{left:130%}}@keyframes ring{to{transform:rotate(360deg)}}@keyframes fall{to{transform:translateY(110vh) rotate(500deg);opacity:0}}@keyframes pop{0%{transform:scale(.1)}75%{transform:scale(1.3)}100%{transform:scale(1)}}@keyframes tie{from{transform:translateX(-120px) rotate(-50deg);opacity:0}to{transform:none;opacity:1}}@keyframes bounce{to{transform:translateY(-12px) rotate(4deg)}}@keyframes seal{to{transform:scale(1.08);filter:drop-shadow(0 0 28px #f4c96b)}}@keyframes heart{50%{transform:scale(1.12)}}@keyframes spark{to{transform:translate(var(--x),var(--y)) scale(0);opacity:0}}
+
+.hidden-input{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.memory-add{display:inline-flex;align-items:center;justify-content:center;border:1px solid #f4c96b66;border-radius:999px;padding:12px 23px;background:linear-gradient(135deg,#ffffff12,#ffffff05);color:#f8d58b;font-weight:bold;box-shadow:0 8px 30px #0005;cursor:pointer;transition:.35s}
+.memory-add:hover{transform:translateY(-3px);box-shadow:0 14px 35px #0007}
+.cinematic-gallery{display:grid;grid-template-columns:1fr 1.2fr 1fr;gap:13px;align-items:center;margin:28px 0 10px}
+.memory-card{padding:8px;border-radius:20px;background:linear-gradient(145deg,#f9df9a,#80502f);box-shadow:0 18px 38px #0009;transform:rotate(-4deg);transition:transform .6s,box-shadow .6s}
+.memory-card:nth-child(3){transform:rotate(4deg)}
+.memory-card.featured{transform:translateY(-9px) rotate(0);padding:9px;box-shadow:0 28px 58px #000a}
+.memory-card:hover{transform:translateY(-8px) rotate(0);box-shadow:0 28px 58px #000a}
+.photo-placeholder{aspect-ratio:4/5;border-radius:14px;background:linear-gradient(160deg,#642b48,#21101a);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#ead3d7;font-size:34px;overflow:hidden;position:relative}
+.photo-placeholder:after{content:"";position:absolute;inset:0;background:linear-gradient(125deg,#fff3,transparent 34%,transparent 68%,#0004)}
+.photo-placeholder span{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#dcc3c9}
+.memory-card img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
+.gallery-note{font-size:11px;color:#bda8b0;margin:9px 0 20px}
+@keyframes memoryReveal{from{opacity:0;transform:translateY(25px) scale(.92) rotate(-5deg)}to{opacity:1;transform:none}}
+.memory-card.reveal{animation:memoryReveal .9s cubic-bezier(.2,.8,.2,1) both}
+@media(max-width:560px){.card{padding:27px 15px}.alt{margin:10px 0 0}.promises{grid-template-columns:1fr}.cinematic-gallery{gap:8px}.memory-card{padding:6px;border-radius:15px}.photo-placeholder,.memory-card img{border-radius:10px}.memory-card.featured{transform:translateY(-5px)}}
 </style>
 </head>
 <body>
-<div class="app">
-<header class="top"><div class="brand">Rakhi Forever</div><button class="musicBtn" id="music">♪ Music: Off</button></header>
 <div class="progress"><i id="bar"></i></div>
+<div id="petals"></div>
+<div class="wrap">
+<div class="top"><button class="sound" id="sound">♪ Soft music</button></div>
 
-<section class="screen active" id="s0"><div class="panel">
-<div class="eyebrow">A sacred little surprise</div><div class="lamp">🪔</div>
-<h1 class="title">Rakhi<br>Forever</h1><p class="sub">Some bonds don't need a reason. They just need a little love, a memory, and a promise.</p>
-<button class="cta" onclick="go(1)">Open the Surprise ✨</button>
-</div></section>
+<section class="screen active" id="s0"><div class="card"><div class="content">
+<div class="eyebrow">A little surprise, made just for you</div>
+<div class="ring"><span>🌸</span></div>
+<h1 class="title">Dear <span class="gold">Deepu</span>…</h1>
+<p class="subtitle">There is a tiny surprise waiting for you.<br>Take a moment, tap below, and let the story unfold. ❤️</p>
+<button class="cta" onclick="next()">Open Your Surprise ✨</button>
+<p class="small" style="margin-top:20px">From Yaswanth</p>
+</div></div></section>
 
-<section class="screen" id="s1"><div class="panel">
-<div class="eyebrow">Before the ritual</div><h2 class="title" style="font-size:45px">Who is sending this?</h2>
-<div class="choices">
-<button class="choice" onclick="setRole('sister')"><strong>👧 Sister</strong><span>I'm making this for my brother</span></button>
-<button class="choice" onclick="setRole('brother')"><strong>👦 Brother</strong><span>I'm making this for my sister</span></button>
+<section class="screen" id="s1"><div class="card"><div class="content">
+<div class="eyebrow">A quiet beginning</div><div class="flame">🪔</div>
+<h2 class="title">For You,<br><span class="gold">Deepu</span></h2>
+<p class="subtitle">Today isn't about how many memories we have. It's simply a little moment to celebrate family, kindness, and good wishes.</p>
+<button class="cta" onclick="next()">Begin the Ritual 🪷</button>
+</div></div></section>
+
+<section class="screen" id="s2"><div class="card"><div class="content">
+<div class="eyebrow">Ritual 01 · Light</div><div class="flame">🪔</div>
+<h2 class="title" style="font-size:48px">Light the Diya,<br><span class="gold">Deepu</span></h2>
+<p class="subtitle">May this little flame bring brightness to every path you choose.</p>
+<button class="cta" id="diya" onclick="diya()">Light the Diya ✨</button>
+</div></div></section>
+
+<section class="screen" id="s3"><div class="card"><div class="content">
+<div class="eyebrow">Ritual 02 · Blessing</div><h2 class="title" style="font-size:48px">A Sacred Tilak<br>for <span class="gold">Deepu</span></h2>
+<div class="ritual"><span class="main">🪷</span><span class="tilak" id="tilak"></span></div>
+<button class="cta" onclick="doTilak()">Apply Tilak 🔴</button>
+</div></div></section>
+
+<section class="screen" id="s4"><div class="card"><div class="content">
+<div class="eyebrow">Ritual 03 · Rakhi</div><h2 class="title" style="font-size:48px">A Thread of<br><span class="gold">Good Wishes</span></h2>
+<div class="ritual"><span class="main">🤲</span><span class="rakhi" id="rakhi">🧿</span></div>
+<p class="subtitle">A simple thread, carrying a beautiful wish: may you always be happy and protected.</p>
+<button class="cta" onclick="doRakhi()">Tie the Rakhi 🧵</button>
+</div></div></section>
+
+<section class="screen" id="s5"><div class="card"><div class="content">
+<div class="eyebrow">Ritual 04 · Sweetness</div><div class="sweet" style="font-size:92px">🍬</div>
+<h2 class="title" style="font-size:48px">A Little<br><span class="gold">Sweetness</span></h2>
+<p class="subtitle">May the coming year be sweeter than you imagined, Deepu.</p>
+<button class="cta" onclick="sweet()">Offer Sweets 🍬</button>
+</div></div></section>
+
+<section class="screen" id="s6"><div class="card"><div class="content">
+<div class="eyebrow">A tiny memory wall</div><h2 class="title" style="font-size:48px">Little Moments,<br><span class="gold">Deepu</span></h2>
+<p class="subtitle">A few little moments worth keeping close. Add your favorite photos and let them become part of Deepu's little memory wall. ❤️</p>
+<label class="memory-add" for="photos">＋ Add a Memory</label>
+<input id="photos" class="hidden-input" type="file" accept="image/*" multiple>
+<div class="cinematic-gallery" id="gallery">
+  <div class="memory-card"><div class="photo-placeholder">🌸<span>A little moment</span></div></div>
+  <div class="memory-card featured"><div class="photo-placeholder">✨<span>Beautiful memories</span></div></div>
+  <div class="memory-card"><div class="photo-placeholder">🪷<span>Keep smiling</span></div></div>
 </div>
-</div></section>
+<p class="gallery-note">Your photos stay on this device. Nothing is uploaded by this page.</p>
+<button class="cta" onclick="next()">Continue 💖</button>
+</div></div></section>
 
-<section class="screen" id="s2"><div class="panel">
-<div class="eyebrow">Personalize your gift</div><h2 class="title" style="font-size:43px">Made with love</h2>
-<div class="field"><input id="sender" placeholder="Your name"><input id="receiver" placeholder="Your sibling's name"><textarea id="message" placeholder="Write a heartfelt message..."></textarea></div>
-<button class="cta" onclick="saveInfo();go(3)">Continue 🪷</button>
-</div></section>
+<section class="screen" id="s7"><div class="card"><div class="content">
+<div class="eyebrow">A few words from the heart</div>
+<div class="letter"><h3>Dear Deepu,</h3>
+<p>We may not have grown up sharing every moment or talking every day, but you are still a part of my family and someone I genuinely wish the best for.</p>
+<p>This Raksha Bandhan, I just wanted to send you a small reminder that I hope life brings you lots of happiness, success, peace, and beautiful moments.</p>
+<p>May you keep smiling, keep chasing your dreams, and become everything you wish to be.</p>
+<p>Sometimes, bonds don't need a thousand memories to be meaningful. They simply need a little respect, kindness, and good wishes.</p>
+<p style="text-align:center"><strong>Happy Raksha Bandhan, Deepu. ❤️🪷</strong><br>— Yaswanth</p></div>
+<br><button class="cta" onclick="next()">One More Thing… ✨</button>
+</div></div></section>
 
-<section class="screen" id="s3"><div class="panel">
-<div class="eyebrow">Ritual 01</div><div class="lamp">🪔</div><h2 class="title" style="font-size:43px">Light the Diya</h2>
-<p class="sub">Tap the diya and begin the sacred Rakhi moment.</p><button class="cta" id="diya" onclick="lightDiya()">Light the Diya</button>
-</div></section>
+<section class="screen" id="s8"><div class="card"><div class="content">
+<div class="eyebrow">A few promises</div><h2 class="title" style="font-size:48px">For You,<br><span class="gold">Deepu</span></h2>
+<div class="promises">
+<button class="promise" onclick="this.classList.toggle('selected')">🌸 Always wish you well</button>
+<button class="promise" onclick="this.classList.toggle('selected')">🤝 Be there when family needs me</button>
+<button class="promise" onclick="this.classList.toggle('selected')">🎉 Celebrate your happiness</button>
+<button class="promise" onclick="this.classList.toggle('selected')">🧿 Wish you protection & peace</button>
+</div>
+<button class="cta" onclick="seal()">Seal the Wishes 💮</button>
+</div></div></section>
 
-<section class="screen" id="s4"><div class="panel">
-<div class="eyebrow">Ritual 02</div><h2 class="title" style="font-size:43px">Sacred Tilak</h2>
-<div class="ritual"><div class="thali">🪷</div><div class="tilak" id="tilak"></div></div>
-<p class="sub">Place the sacred tilak with one tap.</p><button class="cta" onclick="tilak()">Apply Tilak 🔴</button>
-</div></section>
+<section class="screen" id="s9"><div class="card"><div class="content">
+<div class="eyebrow">The wishes are sealed</div><div class="seal">💮</div>
+<h2 class="title" style="font-size:53px">For <span class="gold">Deepu</span>,<br>with warmth.</h2>
+<p class="subtitle">May every new chapter bring you closer to the life you dream about.</p>
+<button class="cta" onclick="next()">Your Final Surprise 🎁</button>
+</div></div></section>
 
-<section class="screen" id="s5"><div class="panel">
-<div class="eyebrow">Ritual 03</div><h2 class="title" style="font-size:43px">Tie the Rakhi</h2>
-<div class="ritual"><div class="wrist">🤲</div><div class="rakhi" id="rakhi">🧿</div></div>
-<p class="sub">A thread of love. A promise for life.</p><button class="cta" onclick="tieRakhi()">Tie the Rakhi 🧵</button>
-</div></section>
+<section class="screen" id="s10"><div class="card"><div class="content">
+<div class="eyebrow">Just one last wish</div><div class="final-heart">❤️</div>
+<h1 class="title" style="font-size:55px">Happy Raksha<br>Bandhan, <span class="gold">Deepu</span></h1>
+<p class="subtitle">May you always have reasons to smile, courage to chase your dreams, and happiness wherever life takes you.</p>
+<p class="subtitle"><strong>With warm wishes,<br>Yaswanth</strong></p>
+<button class="cta" onclick="celebrate()">Celebrate ✨</button>
+</div></div></section>
 
-<section class="screen" id="s6"><div class="panel">
-<div class="eyebrow">Ritual 04</div><div class="sweet">🍬</div><h2 class="title" style="font-size:43px">Sweeten the Moment</h2>
-<p class="sub">One sweet for every laugh, every fight, and every memory.</p><button class="cta" onclick="sweet()">Offer Sweets 🍬</button>
-</div></section>
-
-<section class="screen" id="s7"><div class="panel">
-<div class="eyebrow">Your memories</div><h2 class="title" style="font-size:43px">Little Moments</h2>
-<p class="sub">Add up to six photos. They stay in this browser unless you choose to share them yourself.</p>
-<input type="file" id="photos" accept="image/*" multiple class="small">
-<div class="gallery" id="gallery"></div>
-<button class="cta" onclick="go(8)">Continue 💖</button>
-</div></section>
-
-<section class="screen" id="s8"><div class="panel">
-<div class="eyebrow">A letter from the heart</div><div class="letter"><h3>To my <span id="toName">favorite human</span>,</h3><p id="letterText">You are one of the most beautiful chapters of my life. Through every silly fight, every laugh and every quiet moment, our bond keeps finding its way back home.</p><p>Whatever changes, whatever distance comes, remember this: you will always have me.</p><p style="text-align:center">With all my love,<br><strong id="fromName">Your sibling</strong> ❤️</p></div>
-<br><button class="cta" onclick="go(9)">Seal the Promise 🤝</button>
-</div></section>
-
-<section class="screen" id="s9"><div class="panel">
-<div class="eyebrow">Forever promises</div><h2 class="title" style="font-size:43px">I Promise…</h2>
-<div class="promise">
-<button onclick="pick(this)">To always have your back 🤝</button><button onclick="pick(this)">To celebrate your wins 🎉</button><button onclick="pick(this)">To listen without judging 💛</button><button onclick="pick(this)">To never let distance win 🌏</button>
-</div><button class="cta" onclick="seal()">Seal Our Bond 🔒</button>
-</div></section>
-
-<section class="screen" id="s10"><div class="panel">
-<div class="eyebrow">The bond is sealed</div><div class="seal">💮</div><h1 class="title" style="font-size:49px">Forever<br>Sibling Bond</h1>
-<p class="sub" id="finalText">A promise made with love, carried for life.</p>
-<button class="cta" onclick="go(11)">One Last Surprise 🎁</button>
-</div></section>
-
-<section class="screen" id="s11"><div class="panel">
-<div class="eyebrow">Just for you</div><h1 class="title" style="font-size:48px">Happy Raksha Bandhan ❤️</h1>
-<p class="sub" id="finalLetter"></p>
-<div class="sharebox" id="share"></div>
-<button class="cta" onclick="copyLink()">Copy Surprise Link 🔗</button>
-<button class="secondary" onclick="restart()">Start Again</button>
-<p class="small" style="margin-top:18px">This is an original free project — not affiliated with BuildNectic.</p>
-</div></section>
-
-<footer>Made with ❤️ for a bond that lasts forever.</footer>
+<footer class="small" style="text-align:center;padding-top:15px">A private little digital gift • Made with ❤️ by Yaswanth</footer>
 </div>
 <script>
-const $=id=>document.getElementById(id);let step=0,role='',data={sender:'',receiver:'',message:''};
-function go(n){document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));$('s'+n).classList.add('active');step=n;$('bar').style.width=(n/11*100)+'%';scrollTo({top:0,behavior:'smooth'})}
-function setRole(r){role=r;go(2)}
-function saveInfo(){data.sender=$('sender').value.trim()||'Your sibling';data.receiver=$('receiver').value.trim()||'my favorite human';data.message=$('message').value.trim()||'No matter how many miles, years, or silly fights come between us, you will always be one of my favorite people.';$('toName').textContent=data.receiver;$('fromName').textContent=data.sender;$('letterText').textContent=data.message}
-function lightDiya(){ $('diya').textContent='Diya is glowing ✨'; $('diya').disabled=true; setTimeout(()=>go(4),650)}
-function tilak(){$('tilak').classList.add('done');setTimeout(()=>go(5),700)}
-function tieRakhi(){$('rakhi').classList.add('tie');setTimeout(()=>go(6),1100)}
-function sweet(){for(let i=0;i<18;i++){let e=document.createElement('span');e.textContent='✨';e.style.cssText=`position:fixed;left:${Math.random()*100}vw;top:${50+Math.random()*20}vh;font-size:${12+Math.random()*22}px;z-index:99;animation:float 1.4s ease-out forwards`;document.body.appendChild(e);setTimeout(()=>e.remove(),1400)}setTimeout(()=>go(7),700)}
-function pick(b){b.classList.toggle('selected')}
-$('photos').addEventListener('change',e=>{let files=[...e.target.files].slice(0,6);$('gallery').innerHTML='';files.forEach(f=>{let box=document.createElement('div');box.className='photo';let img=document.createElement('img');img.src=URL.createObjectURL(f);box.appendChild(img);$('gallery').appendChild(box)})})
-function seal(){let picked=document.querySelectorAll('.promise .selected').length;if(!picked){alert('Choose at least one promise ❤️');return}$('finalText').textContent=`${data.sender} & ${data.receiver} — ${picked} promise${picked>1?'s':''}, one forever bond.`;go(10)}
-function finish(){let base=location.href.split('?')[0];let p=new URLSearchParams({from:data.sender,to:data.receiver,msg:data.message,role});return base+'?'+p.toString()}
-function copyLink(){navigator.clipboard?.writeText(finish()).then(()=>alert('Surprise link copied! ❤️')).catch(()=>prompt('Copy this link:',finish()))}
-function restart(){location.href=location.href.split('?')[0]}
-(function load(){let p=new URLSearchParams(location.search);if(p.get('to')){data={sender:p.get('from')||'Your sibling',receiver:p.get('to'),message:p.get('msg')||'A special Rakhi message just for you.'};$('sender').value=data.sender;$('receiver').value=data.receiver;$('message').value=data.message;setTimeout(()=>{go(2)},100)}})()
-let audioCtx,on=false;
-$('music').onclick=()=>{on=!on;$('music').textContent=on?'♪ Music: On':'♪ Music: Off';if(on){audioCtx=audioCtx||new AudioContext();let o=audioCtx.createOscillator(),g=audioCtx.createGain();o.frequency.value=261.63;g.gain.value=.025;o.connect(g);g.connect(audioCtx.destination);o.start();setInterval(()=>{if(on){let n=audioCtx.createOscillator(),v=audioCtx.createGain();n.frequency.value=[261.63,329.63,392,523.25][Math.floor(Math.random()*4)];v.gain.value=.018;n.connect(v);v.connect(audioCtx.destination);n.start();n.stop(audioCtx.currentTime+.5)}} ,900)}};
-const st=document.createElement('style');st.textContent='@keyframes float{to{transform:translateY(-180px) scale(1.8);opacity:0}}';document.head.appendChild(st);
+const total=11;let n=0;
+function show(i){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));document.getElementById('s'+i).classList.add('active');n=i;document.getElementById('bar').style.width=(i/(total-1)*100)+'%';window.scrollTo({top:0,behavior:'smooth'});petals(8)}
+function next(){show(n+1);sparkles()}
+function petals(count=5){for(let i=0;i<count;i++){let p=document.createElement('div');p.className='petal';p.textContent=['🌸','🌺','✨','🪷'][Math.floor(Math.random()*4)];p.style.left=Math.random()*100+'vw';p.style.animationDuration=(5+Math.random()*5)+'s';p.style.fontSize=(12+Math.random()*16)+'px';document.getElementById('petals').appendChild(p);setTimeout(()=>p.remove(),11000)}}
+function sparkles(){for(let i=0;i<18;i++){let e=document.createElement('div');e.className='spark';e.textContent='✦';e.style.left='50vw';e.style.top='50vh';e.style.fontSize=(10+Math.random()*18)+'px';e.style.setProperty('--x',(Math.random()*300-150)+'px');e.style.setProperty('--y',(Math.random()*300-150)+'px');document.body.appendChild(e);setTimeout(()=>e.remove(),1300)}}
+function diya(){document.getElementById('diya').textContent='The diya is glowing for Deepu ✨';document.getElementById('diya').disabled=true;setTimeout(next,900)}
+function doTilak(){document.getElementById('tilak').classList.add('on');sparkles();setTimeout(next,850)}
+function doRakhi(){document.getElementById('rakhi').classList.add('on');sparkles();setTimeout(next,1300)}
+function sweet(){sparkles();petals(15);setTimeout(next,800)}
+document.getElementById('photos').addEventListener('change',e=>{
+  let fs=[...e.target.files].slice(0,6),g=document.getElementById('gallery');
+  if(!fs.length)return; g.innerHTML='';
+  fs.forEach((f,idx)=>{let s=document.createElement('div');s.className='memory-card '+(idx===1?'featured ':'')+'reveal';let im=document.createElement('img');im.src=URL.createObjectURL(f);im.alt='Memory '+(idx+1)+' for Deepu';s.appendChild(im);g.appendChild(s)});
+  document.querySelector('.memory-add').textContent='＋ Add More Memories'; sparkles(); petals(10);
+})
+function seal(){let c=document.querySelectorAll('.promise.selected').length;if(!c){alert('Choose at least one wish ❤️');return}show(9);sparkles();petals(20)}
+function celebrate(){sparkles();petals(35);for(let i=0;i<50;i++){let e=document.createElement('div');e.className='spark';e.textContent=['❤️','✨','🌸','💮'][Math.floor(Math.random()*4)];e.style.left=Math.random()*100+'vw';e.style.top=(45+Math.random()*20)+'vh';e.style.setProperty('--x',(Math.random()*500-250)+'px');e.style.setProperty('--y',(-100-Math.random()*300)+'px');document.body.appendChild(e);setTimeout(()=>e.remove(),1800)}}
+let ac=null,on=false;
+document.getElementById('sound').onclick=()=>{on=!on;document.getElementById('sound').textContent=on?'♪ Music: On':'♪ Soft music';if(on){ac=ac||new AudioContext();let notes=[261.63,329.63,392,523.25];let i=0;setInterval(()=>{if(!on)return;let o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.value=notes[i++%notes.length];g.gain.setValueAtTime(.0001,ac.currentTime);g.gain.exponentialRampToValueAtTime(.025,ac.currentTime+.04);g.gain.exponentialRampToValueAtTime(.0001,ac.currentTime+.8);o.connect(g);g.connect(ac.destination);o.start();o.stop(ac.currentTime+.85)},950)}}
+petals(12);
 </script>
-</body></html>
+</body>
+</html>
